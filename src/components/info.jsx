@@ -1,5 +1,6 @@
 import React from 'react'
 import './info.css'
+import Courses from './Courses'
 import Teachers from './Teachers'
 import Learners from './Learners'
 import Testimonial from './Testimonial'
@@ -28,24 +29,30 @@ function Info() {
         </div>
       </section>
 
+      <Courses />
+
       <section className="features">
         <div className="features-inner">
-          <div className="feature">
-            <img src="https://cdn.kastatic.org/images/lohp/personalized_learning_icon.png" alt="Personalized learning" />
-            <h3>Personalized learning</h3>
-            <p>Students practice at their own pace, first filling in gaps in their understanding and then accelerating their learning.</p>
-          </div>
+          <h2 className="section-title">Why Khan Academy works</h2>
+          
+          <div className="features-grid">
+            <div className="feature">
+              <img src="https://cdn.kastatic.org/images/lohp/personalized_learning_icon.png" alt="Personalized learning" />
+              <h3>Personalized learning</h3>
+              <p>Students practice at their own pace, first filling in gaps in their understanding and then accelerating their learning.</p>
+            </div>
 
-          <div className="feature">
-            <img src="https://cdn.kastatic.org/images/lohp/trusted_content_icon.png" alt="Trusted content" />
-            <h3>Trusted content</h3>
-            <p>Created by experts, our library of standards-aligned practice and lessons covers K–12 math, grammar, science and more.</p>
-          </div>
+            <div className="feature">
+              <img src="https://cdn.kastatic.org/images/lohp/trusted_content_icon.png" alt="Trusted content" />
+              <h3>Trusted content</h3>
+              <p>Created by experts, our library of standards-aligned practice and lessons covers K–12 math, grammar, science and more.</p>
+            </div>
 
-          <div className="feature">
-            <img src="https://cdn.kastatic.org/images/lohp/empower_teachers_icon.png" alt="Tools to empower teachers" />
-            <h3>Tools to empower teachers</h3>
-            <p>Teachers can identify gaps in students' understanding, tailor instruction, and meet the needs of every learner.</p>
+            <div className="feature">
+              <img src="https://cdn.kastatic.org/images/lohp/empower_teachers_icon.png" alt="Tools to empower teachers" />
+              <h3>Tools to empower teachers</h3>
+              <p>Teachers can identify gaps in students' understanding, tailor instruction, and meet the needs of every learner.</p>
+            </div>
           </div>
         </div>
       </section>
